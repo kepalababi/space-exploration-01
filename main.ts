@@ -8,6 +8,9 @@
 // Kestrel across the Ember Reach, scan seven sites, harvest salvage and
 // crystals, mind the fuel gauge, and beat the 12:00 clock. Four screenshots
 // in screenshots/ (the first by name is the cover: mid-flight at Kethra-3).
+// The README's three make.fun badges use the live /badge/... URLs, verified
+// 200 for this bounty on 7 Dec 2026 — the bare /<slug>.svg form 404s here,
+// so the badge form is per-bounty, not one rule for every competition.
 //
 // Serve it locally to play-test: `python3 -m http.server --directory game`
 // then open http://localhost:8000.
